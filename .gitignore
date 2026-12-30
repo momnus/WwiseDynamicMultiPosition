@@ -1,0 +1,27 @@
+# Unreal
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+unreal/CarMusicDemo/Plugins/
+unreal/CarMusicDemo/Content/WwiseAudio/
+*.sln
+*.pdb
+
+# Unity
+Library/
+Temp/
+Logs/
+UserSettings/
+
+# Wwise project and recordings: built by wwise/build_project.py
+/wwise/CarMusic/
+/build/
+*.bnk
+*.wem
+*.wav
+
+__pycache__/
+*.pyc
+*.obj
+*.exe

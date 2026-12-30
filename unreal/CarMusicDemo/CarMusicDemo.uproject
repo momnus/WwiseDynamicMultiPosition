@@ -1,0 +1,6 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.3",
+	"Modules": [{ "Name": "CarMusicDemo", "Type": "Runtime", "LoadingPhase": "Default" }],
+	"Plugins": [{ "Name": "Wwise", "Enabled": true }]
+}
